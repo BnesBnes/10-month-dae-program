@@ -36,6 +36,7 @@ def play_game():
 
         guess_history.append(guess)
         attempts += 1
+#adds an attempt to the guess history and adds 1 to the attempts
 
         if guess == number:
             print("Congratulations!", name, "You guessed correctly!")
@@ -52,5 +53,5 @@ def play_game():
         print("Game over! You've used all your attempts.")
         print("The correct number was", number)
 
-play_game()
+play_game(2)
 # end game
